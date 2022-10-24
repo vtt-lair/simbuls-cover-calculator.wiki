@@ -4,5 +4,5 @@ Since most enemies players will be facing will be small or medium creatures, thi
 
 For the above reasons I recommend the following setting based on how you use foundry's line of sight (token vision):
 
-- Center Point (Foundry Vision): For games that utilize walls, lighting, and token vision.*
+- Center Point (Foundry Vision): For games that utilize walls, lighting, and token vision.
 - Four Corner Vision: For games where token vision is turned off, but cover and line of sight are still important game mechanics.
