@@ -1,1 +1,1 @@
-Welcome to the simbuls-cover-calculator wiki!
+Welcome to the Simbul's Cover Calculator wiki!
